@@ -1,0 +1,24 @@
+# node
+node_modules/
+
+# env
+.env
+
+# python venv
+venv/
+.venv/
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+
+# logs
+*.log
+
+# vscode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
